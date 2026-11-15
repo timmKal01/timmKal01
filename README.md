@@ -28,8 +28,9 @@ I build small, pay-per-use [Apify](https://apify.com/m_ctim) actors that turn pu
 
 - [Eventbrite, Meetup & Luma Events Scraper by City](https://apify.com/m_ctim/events-scraper) · [code](https://github.com/timmKal01/events-scraper)
 
-### Social media and trends
+### Video and social media
 
+- [YouTube Transcript & Subtitles Scraper | $0.65 per 1,000](https://apify.com/m_ctim/youtube-transcript-scraper) · [code](https://github.com/timmKal01/youtube-transcript-scraper)
 - [Viral Tweets Tracker: X (Twitter) Posts, Videos & Articles](https://apify.com/m_ctim/viral-tweets-tracker) · [code](https://github.com/timmKal01/viral-tweets-tracker)
 
 ### Jobs and hiring
