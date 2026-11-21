@@ -1,12 +1,50 @@
 # Hi,
 
-I build small, pay-per-use [Apify](https://apify.com/m_ctim) actors that turn public data into something you can use: local business leads with website audits, jobs from company career boards, website tech stacks, SEC filings and official US government data. You run one, you pay per result, no subscription.
+I build small, pay-per-use [Apify](https://apify.com/m_ctim) actors that turn public data into something you can use: local business leads with website audits, YouTube transcripts, jobs from company career boards, startup funding and SEC filings, and official US government data. You run one, you pay per result, no subscription.
 
-[Apify Store](https://apify.com/m_ctim) · [DEV](https://dev.to/timmkal01) · [X](https://x.com/TechTimmydcz) · [Build log](https://tidefeed.vercel.app)
+- Run any of them: [apify.com/m_ctim](https://apify.com/m_ctim)
+- New web design leads every week: [Tidefeed](https://tidefeed.vercel.app/signals)
+- Build notes and write-ups: [dev.to/timmkal01](https://dev.to/timmkal01)
+- Building in public: [@TechTimmydcz](https://x.com/TechTimmydcz)
+
+## How it fits together
+
+```mermaid
+flowchart LR
+    subgraph SRC["Public sources"]
+        GM["Google Maps and business websites"]
+        YT["YouTube captions"]
+        CAR["Company career pages"]
+        GOV["SEC EDGAR and SAM.gov"]
+    end
+
+    subgraph ACT["Apify actors"]
+        GF["No-Website Leads"]
+        YTS["YouTube Transcripts"]
+        ATS["ATS and Remote Jobs"]
+        FD["Startup Funding, SEC and GovCon"]
+    end
+
+    subgraph OUT["What you get"]
+        L["Leads with phone and a website audit"]
+        T["Clean transcripts for AI and research"]
+        H["Hiring signals by company"]
+        F["Funding, filing and contract signals"]
+    end
+
+    GM --> GF --> L
+    YT --> YTS --> T
+    CAR --> ATS --> H
+    GOV --> FD --> F
+
+    OUT -.-> API["JSON, CSV or API in your own tools"]
+    OUT -.-> MCP["AI agents over Apify MCP"]
+    L -.-> TF["Tidefeed: only new leads, every week"]
+```
 
 ## How I build them
 
-- Official APIs and public data first. Google Maps is the exception: it turns away cloud servers, so Google Maps Leads and Website Gap Finder read it through Apify's residential proxies, and that cost is in the price.
+- Official APIs and public data first. Google Maps and YouTube are the exceptions: they turn away cloud servers, so Google Maps No-Website Leads and the YouTube Transcript Scraper go through Apify's residential proxies, and that cost is in the price.
 - No account logins or session cookies. The X actor runs on the official X API with your own key.
 - Requests to official APIs say which tool sent them.
 - Rows carry a `rowType`, so a script or an AI agent can tell data from notes and errors.
