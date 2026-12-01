@@ -69,6 +69,7 @@ flowchart LR
 ### Video and social media
 
 - [YouTube Transcript & Subtitles Scraper | $0.65 per 1,000](https://apify.com/m_ctim/youtube-transcript-scraper) · [code](https://github.com/timmKal01/youtube-transcript-scraper)
+- [Instagram Reels Transcript Scraper: Reels to Text](https://apify.com/m_ctim/instagram-reels-transcript-scraper) · [code](https://github.com/timmKal01/instagram-reels-transcript-scraper)
 - [Viral Tweets Tracker: X (Twitter) Posts, Videos & Articles](https://apify.com/m_ctim/viral-tweets-tracker) · [code](https://github.com/timmKal01/viral-tweets-tracker)
 
 ### Jobs and hiring
