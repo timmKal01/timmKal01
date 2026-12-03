@@ -114,6 +114,6 @@ flowchart LR
 
 ### Sports
 
-- [Sports Betting Odds: Pinnacle & Bovada + Arbitrage](https://apify.com/m_ctim/sports-odds-comparison) · [code](https://github.com/timmKal01/sports-odds-comparison)
+- [Sports Betting Odds: Pinnacle, FanDuel & Bovada + Arbitrage](https://apify.com/m_ctim/sports-odds-comparison) · [code](https://github.com/timmKal01/sports-odds-comparison)
 
 <!-- CATALOG:END -->
