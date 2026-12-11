@@ -6,7 +6,7 @@ import fs from 'fs';
 import os from 'os';
 import path from 'path';
 
-const token = JSON.parse(fs.readFileSync(path.join(os.homedir(), '.apify', 'auth.json'), 'utf8')).token;
+const token = process.env.APIFY_TOKEN || JSON.parse(fs.readFileSync(path.join(os.homedir(), '.apify', 'auth.json'), 'utf8')).token;
 const h = { Authorization: `Bearer ${token}` };
 const readme = new URL('./README.md', import.meta.url);
 
@@ -21,6 +21,7 @@ const SECTIONS = [
     ['Monitoring and alerts', ['hacker-news-keyword-tracker', 'rss-feed-tracker', 'app-store-review-tracker', 'certificate-transparency-monitor']],
     ['Developer and research data', ['github-repo-discovery-tracker', 'pypi-download-stats-tracker', 'arxiv-preprint-tracker', 'pubmed-research-alert']],
     ['Weather and hazards', ['us-weather-tracker', 'field-operations-risk-briefing', 'space-weather-alert', 'noaa-tsunami-warning-tracker']],
+    ['Prediction markets', ['kalshi-market-intelligence']],
     ['Sports', ['sports-odds-comparison', 'live-football-scores']],
 ];
 

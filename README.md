@@ -112,6 +112,10 @@ flowchart LR
 - [Space Weather Alerts: Aurora & Radio Blackout](https://apify.com/m_ctim/space-weather-alert) · [code](https://github.com/timmKal01/space-weather-alert)
 - [Tsunami Warning Tracker: Active NOAA Alerts](https://apify.com/m_ctim/noaa-tsunami-warning-tracker) · [code](https://github.com/timmKal01/noaa-tsunami-warning-tracker)
 
+### Prediction markets
+
+- [Kalshi Scraper: Live Odds, Order Book & Candles](https://apify.com/m_ctim/kalshi-market-intelligence) · [code](https://github.com/timmKal01/kalshi-market-intelligence)
+
 ### Sports
 
 - [Sports Betting Odds: Pinnacle, FanDuel & Bovada + Arbitrage](https://apify.com/m_ctim/sports-odds-comparison) · [code](https://github.com/timmKal01/sports-odds-comparison)
