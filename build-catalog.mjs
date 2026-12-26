@@ -25,15 +25,12 @@ const SECTIONS = [
     ['Sports', ['sports-odds-comparison', 'live-football-scores']],
 ];
 
-// Public on Apify but left off this page on purpose.
-const SKIP = ['crypto-price-tracker'];
-
 const list = (await (await fetch('https://api.apify.com/v2/acts?my=true&limit=200', { headers: h })).json()).data.items;
 const pub = {};
 for (const a of list) {
     // The list endpoint doesn't report isPublic reliably, so read each actor's own record.
     const d = (await (await fetch(`https://api.apify.com/v2/acts/${a.id}`, { headers: h })).json()).data;
-    if (d.isPublic && !SKIP.includes(d.name)) pub[d.name] = d.title;
+    if (d.isPublic) pub[d.name] = d.title;
 }
 
 const line = (name) => `- [${pub[name]}](https://apify.com/m_ctim/${name}) · [code](https://github.com/timmKal01/${name})`;

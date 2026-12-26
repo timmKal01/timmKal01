@@ -44,7 +44,7 @@ flowchart LR
 
 ## How I build them
 
-- Official APIs and public data first. Google Maps and YouTube are the exceptions: they turn away cloud servers, so Google Maps No-Website Leads and the YouTube Transcript Scraper go through Apify's residential proxies, and that cost is in the price.
+- Official APIs and public data first. Google Maps, YouTube and Instagram are the exceptions: they turn away cloud servers, so Google Maps No-Website Leads and the YouTube and Instagram transcript scrapers go through Apify's residential proxies, and that cost is in the price. The TikTok scraper uses them only as a backup.
 - No account logins or session cookies. The X actor runs on the official X API with your own key.
 - Requests to official APIs say which tool sent them.
 - Rows carry a `rowType`, so a script or an AI agent can tell data from notes and errors.
