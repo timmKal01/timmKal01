@@ -69,7 +69,8 @@ flowchart LR
 ### Video and social media
 
 - [YouTube Transcript & Subtitles Scraper | $0.65 per 1,000](https://apify.com/m_ctim/youtube-transcript-scraper) · [code](https://github.com/timmKal01/youtube-transcript-scraper)
-- [Instagram Reels Transcript Scraper: Reels to Text](https://apify.com/m_ctim/instagram-reels-transcript-scraper) · [code](https://github.com/timmKal01/instagram-reels-transcript-scraper)
+- [TikTok Transcript & Captions Scraper | $0.90 per 1,000](https://apify.com/m_ctim/tiktok-transcript-scraper) · [code](https://github.com/timmKal01/tiktok-transcript-scraper)
+- [Instagram Reels Transcript Scraper | $9 per 1,000](https://apify.com/m_ctim/instagram-reels-transcript-scraper) · [code](https://github.com/timmKal01/instagram-reels-transcript-scraper)
 - [Viral Tweets Tracker: X (Twitter) Posts, Videos & Articles](https://apify.com/m_ctim/viral-tweets-tracker) · [code](https://github.com/timmKal01/viral-tweets-tracker)
 
 ### Jobs and hiring
@@ -114,7 +115,8 @@ flowchart LR
 
 ### Prediction markets
 
-- [Kalshi Scraper: Live Odds, Order Book & Candles](https://apify.com/m_ctim/kalshi-market-intelligence) · [code](https://github.com/timmKal01/kalshi-market-intelligence)
+- [Kalshi Scraper: Top Movers, Live Odds & Trading Costs](https://apify.com/m_ctim/kalshi-market-intelligence) · [code](https://github.com/timmKal01/kalshi-market-intelligence)
+- [Kalshi vs Polymarket Arbitrage: Net Profit After Fees](https://apify.com/m_ctim/kalshi-polymarket-arbitrage) · [code](https://github.com/timmKal01/kalshi-polymarket-arbitrage)
 
 ### Sports
 

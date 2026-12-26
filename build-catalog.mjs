@@ -14,23 +14,26 @@ const readme = new URL('./README.md', import.meta.url);
 const SECTIONS = [
     ['Leads and websites', ['local-business-leads', 'website-gap-finder', 'tech-stack-lead-finder', 'company-buying-signal-report', 'website-tech-stack-detector', 'website-lead-extractor']],
     ['Events', ['events-scraper']],
-    ['Video and social media', ['youtube-transcript-scraper', 'instagram-reels-transcript-scraper', 'viral-tweets-tracker']],
+    ['Video and social media', ['youtube-transcript-scraper', 'tiktok-transcript-scraper', 'instagram-reels-transcript-scraper', 'viral-tweets-tracker']],
     ['Jobs and hiring', ['ats-jobs-aggregator', 'remoteok-job-scraper', 'hn-whos-hiring-parser', 'bls-occupation-wage-lookup']],
     ['SEC filings and funding', ['form-d-fundraising-tracker', 'sec-8k-material-event-tracker', 'sec-filing-full-text-search', 'sec-reg-a-offering-tracker']],
     ['US government data', ['federal-contract-award-tracker', 'nonprofit-990-tracker', 'npi-registry-lookup', 'gsa-per-diem-rate-lookup', 'us-economic-calendar']],
     ['Monitoring and alerts', ['hacker-news-keyword-tracker', 'rss-feed-tracker', 'app-store-review-tracker', 'certificate-transparency-monitor']],
     ['Developer and research data', ['github-repo-discovery-tracker', 'pypi-download-stats-tracker', 'arxiv-preprint-tracker', 'pubmed-research-alert']],
     ['Weather and hazards', ['us-weather-tracker', 'field-operations-risk-briefing', 'space-weather-alert', 'noaa-tsunami-warning-tracker']],
-    ['Prediction markets', ['kalshi-market-intelligence']],
+    ['Prediction markets', ['kalshi-market-intelligence', 'kalshi-polymarket-arbitrage']],
     ['Sports', ['sports-odds-comparison', 'live-football-scores']],
 ];
+
+// Public on Apify but left off this page on purpose.
+const SKIP = ['crypto-price-tracker'];
 
 const list = (await (await fetch('https://api.apify.com/v2/acts?my=true&limit=200', { headers: h })).json()).data.items;
 const pub = {};
 for (const a of list) {
     // The list endpoint doesn't report isPublic reliably, so read each actor's own record.
     const d = (await (await fetch(`https://api.apify.com/v2/acts/${a.id}`, { headers: h })).json()).data;
-    if (d.isPublic) pub[d.name] = d.title;
+    if (d.isPublic && !SKIP.includes(d.name)) pub[d.name] = d.title;
 }
 
 const line = (name) => `- [${pub[name]}](https://apify.com/m_ctim/${name}) · [code](https://github.com/timmKal01/${name})`;
